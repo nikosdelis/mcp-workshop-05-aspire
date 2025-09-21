@@ -1,0 +1,64 @@
+# .gitignore for .NET / ASP.NET Core "aspire" project
+
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider / JetBrains IDEs
+.idea/
+*.sln.iml
+*.DotSettings.user
+_ReSharper*/
+
+# VS Code
+.vscode/
+
+# NuGet packages and caches
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+.nuget/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Node / frontend
+node_modules/
+wwwroot/node_modules/
+
+# ASP.NET Core local settings / secrets
+appsettings.Development.json
+appsettings.Local.json
+local.settings.json
+secrets.json
+
+# Publish / deployment artifacts
+publish/
+*.Publish.xml
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# IIS Express
+/.vs/*/applicationhost.config
+
+# OS files
+.DS_Store
+Thumbs.db
